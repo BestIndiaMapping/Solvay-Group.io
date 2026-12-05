@@ -14,9 +14,8 @@
     Margin-left: 6%;
     margin-right: 10%; 
     margin-top: 0%;
-    padding: 0.5%;
     border-radius: 10px;
-    background: linear-gradient(90deg,rgb(138, 191, 54) 0%, rgba(255, 255, 255, 1) 90%);
+    background: linear-gradient( 90deg, rgba(255, 255, 255, 1) 0%, rgb(247, 254, 235) 100%);
     font-family: "Latin Modern Roman", serif; font-size: 30px; font-weight: 200;
     animation: Anim 900ms 0s both;
     animation-iteration-count: 1;
@@ -24,6 +23,7 @@
     text-shadow: 30px;
     transition: transform 0.25s ease, box-shadow 0.25s ease;
     box-shadow: inset 5px 0 #638d26;
+    height: 50px;
     }   
 
 .B{
@@ -31,9 +31,9 @@
     Margin-left: 6%;
     margin-right: 10%; 
     margin-top: 2%;
-    padding: 0.5%;
+  
     border-radius: 10px;
-    background: linear-gradient(90deg,rgb(96, 211, 157) 0%, rgba(255, 255, 255, 1) 90%);
+    background: linear-gradient( 90deg, rgba(255, 255, 255, 1) 0%, #e6fafa 100%);
     font-family: "Latin Modern Roman", serif; font-size: 30px; font-weight: 200;
     animation: Anim 900ms 100ms both;
     animation-iteration-count: 1;
@@ -46,15 +46,16 @@
     Margin-left: 6%;
     margin-right: 10%; 
     margin-top: 2%;
-    padding: 0.5%;
+    
     border-radius: 10px;
-    background: linear-gradient(90deg,rgb(161, 134, 188) 0%, rgba(255, 255, 255, 1) 90%);
+    background: linear-gradient( 90deg, rgba(255, 255, 255, 1) 0%, #f4e3ff 100%);
     font-family: "Latin Modern Roman", serif; font-size: 30px; font-weight: 200; 
     animation: Anim 900ms 200ms both;
     animation-iteration-count: 1;
     position: relative;
     transition: transform 0.25s ease, box-shadow 0.25s ease;
     box-shadow: inset 5px 0 #64268d;
+    height: 50px
 }
 
 .A:hover, .B:hover, .C:hover, .P1:hover, .P2:hover{
@@ -67,7 +68,7 @@
     margin-right: 60%; 
     margin-top: 0%;
     padding: 2%;
-    background-color: rgba(255, 255, 255, 0.774);
+    background-color: rgba(255, 255, 255, 0);
     border-left: 0px solid #58585877;
     display: flex;
     flex-direction: column;
@@ -78,6 +79,16 @@
     transform: translateX(-20px);
     transition: opacity 0.25s ease, transform 0.35s ease;
     }
+.SM{
+    color: black;
+      text-decoration: none;
+      border-radius: 6px;
+      background-color: aliceblue;
+      display: flex;
+      width: 250px;
+      align-items: center;
+      justify-content: space-evenly;
+}
 .SM2[open] .D {
     opacity: 1;
     transform: translateX(0);
@@ -88,7 +99,7 @@
     Margin-left: 6%;
     margin-right: 10%; 
     margin-top: 2%;
-    padding: 0.5%;
+   height: 50px;
     border-radius: 10px;
     background: linear-gradient(90deg,rgb(134, 188, 186) 0%, rgb(116, 209, 211) 90%);
     font-family: "Latin Modern Roman", serif; font-size: 30px; font-weight: 200; 
@@ -96,13 +107,13 @@
     animation-iteration-count: 1;
     position: relative;
     transition: transform 0.25s ease, box-shadow 0.25s ease;
-    box-shadow: inset 5px 0 #265f8d;}
+    box-shadow: inset 5px 0 3px #265f8d;}
 .P2{
     border: 0px solid rgb(74, 162, 121);
     Margin-left: 6%;
     margin-right: 10%; 
     margin-top: 2%;
-    padding: 0.5%;
+    height: 50px;
     border-radius: 10px;
     background: linear-gradient(90deg,rgb(134, 188, 186) 0%, rgb(116, 209, 211) 90%);
     font-family: "Latin Modern Roman", serif; font-size: 30px; font-weight: 200; 
@@ -112,9 +123,11 @@
     transition: transform 0.25s ease, box-shadow 0.25s ease;
     box-shadow: inset 5px 0 #26758d;}
 
+
 .SM:hover{
-border-color: white;
-text-shadow: 0 0 3px gray;
+border-color: 2px rgb(250, 249, 188);
+text-shadow: 0 0 3px rgb(134, 178, 255);
+box-shadow:0 0 3px rgb(134, 178, 255) ;
 }
 .SM2
 {
@@ -124,8 +137,8 @@ text-shadow: 0 0 3px gray;
     z-index: 9999;
     top: 0;
     left: 0;
-    margin-left: 20px;
-    width: 140px;
+    margin-left: 20px; 
+    width: 150px;
     height: 100vh;
     overflow: hidden;
 
@@ -145,10 +158,14 @@ text-shadow: 0 0 3px gray;
 }
 .Menu{
     color: white; border: 3px solid aliceblue; border-radius: 6px;
-    transition: width 0.35s ease;
+    transition: width 0.35s ease-in-out;
+}
+.Menu:hover{
+    text-shadow: 0 0 4px rgb(255, 255, 255);
+
 }
 
-.SM2:open{
+.SM2[open]{
 width: 350px;
 background-image: linear-gradient(rgba(255, 255, 255, 0.6), rgba(255, 255, 255, 0.6)),url(https://i.pinimg.com/736x/57/a3/51/57a3513e2ca93a9f71ff8d78b9f02e71.jpg);
 border-right: 8px solid #58585877;
@@ -158,6 +175,25 @@ color: black;
 box-shadow: 0 0 90px rgba(0, 0, 0, 0.7);
 
 }
+.SM2[open] .Menu{
+    border: none;
+}
+.Detanim{interpolate-size: allow-keywords;}
+.Detanim::details-content{
+    block-size: 0;
+  opacity: 0;
+  overflow-y: clip;
+  transition: 
+    block-size 0.35s ease-in-out,
+    opacity 0.35s ease,
+    content-visibility 0.35s allow-discrete;
+}
+.Detanim[open]::details-content{
+
+    block-size: auto;
+  opacity: 1;
+}
+
 .SM2[open] .Menu{
      color: rgb(0, 0, 0); border-radius: 6px;
      
@@ -172,31 +208,84 @@ box-shadow: 0 0 90px rgba(0, 0, 0, 0.7);
     100% {
         background-position: 0% 50%;
     }}
+@keyframes details{
+    0%{
+        size: 0%;opacity: 0;
+    }
+    100%{
+        size: 100%;opacity: 1;
+    }
+}
+
+
+@media (min-width: 320px) and (max-width: 999px) {
+
+
+
+}
+
+@media (min-width: 1000px) {
+
+
+
+}
+
 </style>
 </head>
 <!--- Main code structure-->
 <body style="margin: 0%; background-image:radial-gradient(rgba(255, 255, 255, 0)0%, rgb(255, 255, 255)100%), url(https://media.springernature.com/lw685/springer-static/image/art%3A10.1007%2Fs11044-023-09905-9/MediaObjects/11044_2023_9905_Fig2_HTML.png); background-position: 0px;background-position-y:300px ; background-repeat: no-repeat;font-family:Latin Modern Roman;">
-<div style="height: 160px; display: flex; align-items: center; width: 100%;align-items: center; text-align: center; justify-content: center;display: flex-box;z-index: 9000; background-image: url(https://www.haraldhau.com/wp-content/uploads/header-blue.jpg);background-repeat: no-repeat;background-size: 100%;position:fixed;top: 0%;"><p style="font-size: xx-large; color: aliceblue;">Solvay Group - Mocking team</p>
-</div>
-<details class="SM2" style="list-style: none;"> <summary style="font-size: 30px;"><div class="Menu">☰ Menu</div></summary><br><div class="D"><details><summary style="font-size: larger; font-family: 'Times New Roman', Times, serif;">Our Social Media Links</summary><button style="border-radius: 6px;background-color: aliceblue;" class="SM"><a href="https://www.reddit.com/r/IATtards/" target="_blank" style="color: black;text-decoration: none;"><img src="https://static.vecteezy.com/system/resources/previews/018/930/474/non_2x/reddit-logo-reddit-icon-transparent-free-png.png" style="width: 55px; height: 55px;align-self: center;"><p> Check our reddit: r/IATards</p></a></button>
-                   <button style="border-radius: 6px;background-color: aliceblue;" class="SM"><a href="https://discord.gg/9YRvqCTXz2" target="_blank" style="color: black;text-decoration: none;"><img src="https://static.vecteezy.com/system/resources/thumbnails/018/930/604/small/discord-logo-discord-icon-transparent-free-png.png" style="width: 55px; height: 55px;align-self: center;"><p>View Our Discord: r/IATards</p></a></button>
+<div style="height: 160px; display: flex; align-items: center; width: 100%;align-items: center; text-align: center; justify-content: center;display: flex-box;z-index: 9000; background-image: url(https://www.haraldhau.com/wp-content/uploads/header-blue.jpg);background-repeat: no-repeat;background-size: 100%;position:fixed;top: 0%;"><p style="font-size: xx-large; color: aliceblue; padding-left: 30%;">Solvay Group - Mocking team</p>
+<div style="padding-left: 20%;"><a href="IAT-Solvay-cbt/Interface.png" target="_blank" style="color: white; text-decoration: None;" class="Menu">Preview of Exam Interface</a>
+</div></div>
+<details class="SM2" style="list-style: none; background-color: transparent;"> <summary style="font-size: 30px;cursor: pointer;"><div class="Menu">☰ Menu</div></summary><br><div class="D"><details class="Detanim"><summary style="font-size: larger;cursor: pointer;">Our Social Media Links</summary>
+    <br>
+    <a href="https://www.reddit.com/r/IATtards/"target="_blank" class="SM">
+   
+   
+   <img src="https://static.vecteezy.com/system/resources/previews/018/930/474/non_2x/reddit-logo-reddit-icon-transparent-free-png.png" style="width: 55px; height: 55px;align-self: center;"><p> View our reddit: r/IATards</p></a><br>
+   <a href="https://discord.gg/mQGPjVYQgf"
+   target="_blank"
+   class="SM">
+   <img src="https://static.vecteezy.com/system/resources/thumbnails/018/930/604/small/discord-logo-discord-icon-transparent-free-png.png"
+        style="width: 55px;
+               height: 55px;">
+
+   Join Our Discord: r/IATards
+
+</a><br>
     </div>
-    <br><br>
-<div class="D"><details style="list-style: none;">
+    <br>
+<div class="D"><details style="list-style: none;" class="Detanim">
     
-    <summary style="font-size: larger; font-family: 'Times New Roman', Times, serif; align-content: center;">Credits where due</summary>
+    <summary style="font-size: larger; align-content: center;cursor: pointer;">Credits where due</summary>
      <ul>
         <li>u/Profprac for leading and organising</li>
         <li>u/ASClasher for designing the websites and CBT's (Hey thats me!)</li>
+        <li>u/Image_Similar for allowing association of the project as the official portal for Solvay</li>
      </ul>
     
      
+    </details></div>
+    <br>
+<div class="D">
+    <details style="list-style: none;" class="Detanim">
+    <summary style="font-size: larger; align-content: center;cursor: pointer;"><a href="https://www.reddit.com/r/IATtards/wiki/resources/solvay-group/" style="text-decoration: none;color: black;" target="_blank">About Solvay</a></summary>
     </details>
 </div>
+<br>
+<div class="D">
+    <details style="list-style: none;" class="Detanim">
+    <summary style="font-size: larger; align-content: center;cursor: pointer;">Preview of Exam Interface
+        
+    </summary>
+
+    </details>
+</div>
+
 </details>
     
 
-<div style="padding: 3%; font-size: larger; margin-top: 180px;">This Page hosts all the Mocks made by the Solvay Team, and its associated members, for future IAT Aspirants to practice with for highest level of familiarity with the exam pattern.<br>
+<div style="padding: 3%; font-size: larger; margin-top: 160px;">This Page hosts all the Mocks made by the Solvay Team, and its associated members, for future IAT Aspirants to practice with for highest level of familiarity with the exam pattern.<br>
 <p style="background: linear-gradient(-45deg, #5271ee, #3c92e7, #23a6d5, #23d5ab);
     background-size: 400% 400%;
     animation: gradient 15s ease infinite; font-size: xx-large; padding: 1%; border-radius: 6px;">●Check out all mocks published by Solvay so far</p>
@@ -204,15 +293,25 @@ box-shadow: 0 0 90px rgba(0, 0, 0, 0.7);
 </div>
 <div style="display: flex; gap: 180px;">  
 
-    <div style="width: 80%;">
-        <a href="IAT-Solvay-cbt/Solvay IAT Mock Test 1 - CBT.html"" style="color: black;text-decoration: none;" target="_blank"><div class="A"><p>Solvay Mock Test - 1</p></div></a>
-        <a href="IAT-Solvay-cbt/Solvay IAT Mock Test 2 - CBT.html" style="color: black;text-decoration: none;" target="_blank"><div class="B"><p>Solvay Mock Test - 2</p></div></a>
-        <a href="" style="color: black;text-decoration: none;" target="_blank"><div class="C"><p style="color: rgb(103, 103, 103);">Solvay Mock Test - 3 <span style="font-size: small;background-color: beige; border-radius: 9px; padding: 5px;">Not made</span></p></div></a>
+    <div style="width: 80%;margin-top: -5%;">
+        <a href="Solvay IAT Mock Test 1 - CBT.html" style="color: black;text-decoration: none;" target="_blank"><div class="A"><p style="margin-left: 12px;">Solvay Mock Test - 1</p></div></a>
+        <a href="Solvay IAT Mock Test 2 - CBT (1).html" style="color: black;text-decoration: none;" target="_blank"><div class="B"><p style="margin-left: 12px;">Solvay Mock Test - 2</p></div></a>
+        <a href="" style="color: black;text-decoration: none;" target="_blank"><div class="C"><p style="color: rgb(103, 103, 103);margin-left: 12px;">Solvay Mock Test - 3 <span style="font-size: small;background-color: beige; border-radius: 9px; display: inline-flex;
+    align-items: center;
+    vertical-align: middle;
+    line-height: 1;
+    padding: 8px 10px;
+    margin-left: 8px;">Not made</span></p></div></a>
         <p style="background: linear-gradient(-45deg, #5271ee, #3c92e7, #23a6d5, #23d5ab);
     background-size: 400% 400%;
     animation: gradient 15s ease infinite; font-size: xx-large; padding: 1%; border-radius: 6px; margin-left: 40px;">●Tests Made by u/ProfPrac</p>
-    <a href="IAT-Solvay-cbt/PracBank Test 1 - CBT.html" style="color: black;text-decoration: none;" target="_blank"><div class="P1"><p>PracBank Test - 1 (PCM + B)</p></div></a>
-    <a href="" style="color: black;text-decoration: none;" target="_blank"><div class="P2"><p style="color: rgb(103, 103, 103);">PracBank Test - 2 <span style="font-size: small;background-color: beige; border-radius: 9px; padding: 5px;">Biology not added</span></p></div></a>
+    <a href="PracBank Test 1 - CBT.html" style="color: black;text-decoration: none;" target="_blank"><div class="P1"><p>PracBank Test - 1</p></div></a>
+    <a href="" style="color: black;text-decoration: none;" target="_blank"><div class="P2"><p style="color: rgb(103, 103, 103);">PracBank Test - 2<span style="font-size: small;background-color: beige; border-radius: 9px; display: inline-flex;
+    align-items: center;
+    vertical-align: middle;
+    line-height: 1;
+    padding: 8px 10px;
+    margin-left: 8px;">Biology WIP</span></p></div></a><br><br>
     </div>
    <div style="
    background-color: bisque;
@@ -232,32 +331,5 @@ box-shadow: 0 0 90px rgba(0, 0, 0, 0.7);
     </ul>
    </div>
 </div>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<!-- Fresh Pages deployment trigger -->
-
-
-
-
-
-
 </body>
 </html>
