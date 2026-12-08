@@ -1,5 +1,8 @@
 <!doctype html>
-<html><link rel="stylesheet" href="https://lalten.github.io/lmweb/style/latinmodern-roman.css"><head>
+<html>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">    
+<link rel="stylesheet" href="https://lalten.github.io/lmweb/style/latinmodern-roman.css">
+<link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css"><head>
     <style>
         @keyframes Anim{
            0%   {background: transparent; opacity: 0; left:-10000px; top:0px;}
@@ -107,6 +110,7 @@ html{
     Margin-left: 6%;
     margin-right: 10%; 
     margin-top: 2%;
+    margin-bottom: 2%;
    min-height: 50px;
     border-radius: 10px;
     background: linear-gradient(90deg,rgb(134, 188, 186) 0%, rgb(116, 209, 211) 90%);
@@ -147,7 +151,7 @@ box-shadow:0 0 3px rgb(134, 178, 255) ;
     left: 0;
     margin-left: 20px; 
     width: 150px;
-    height: 100vh;
+    height: 100%;
     overflow: auto;
 
     border-radius: 0 10px 10px 0;
@@ -165,8 +169,20 @@ box-shadow:0 0 3px rgb(134, 178, 255) ;
     content: "";
 }
 .Menu{
-    color: white; border: 3px solid aliceblue; border-radius: 6px;
+    color: white; 
     transition: width 0.35s ease-in-out;
+    min-width: 130px;
+    cursor: pointer;
+    z-index: 99;
+    position: relative;
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(4px) saturate(120%);
+  -webkit-backdrop-filter: blur(4px) saturate(120%);
+  border: 2px solid rgba(255, 255, 255, 0.45);
+  border-radius: 12px;
+  box-shadow: 0 6px 16px rgba(31, 38, 135, 0.16),
+              inset 0 1px 6px rgba(255, 255, 255, 0.25);
+  font-size: 3vh;
 }
 .Menu:hover{
     text-shadow: 0 0 4px rgb(255, 255, 255);
@@ -251,29 +267,56 @@ box-shadow: 0 0 90px rgba(0, 0, 0, 0.7);
               inset 0 1px 6px rgba(255, 255, 255, 0.25);
 }
 .glass2 {
-  position: relative;
+  background:radial-gradient(rgba(178, 209, 255, 0.788) 0%, rgba(36, 124, 239, 0.646) 90%);
+  backdrop-filter: blur(4px) saturate(120%);
+  -webkit-backdrop-filter: blur(4px) saturate(120%);
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  box-shadow: 0 6px 16px rgba(31, 38, 135, 0.16),
+              inset 0 1px 6px rgba(255, 255, 255, 0.25);font-size: 4vh; color: aliceblue;
+height: 20%;max-height: 40%; display: flex; align-items: center; width: 100%; text-align: center; justify-content: center;z-index: 9000;position:fixed;top: 0%;box-shadow: 0 0 9px black;
+}
+.Tests{
+    display: flex; gap: 180px;
+}
+ @media (max-width: 767px) {
+
+.Menu{
+    color: white; 
+    transition: width 0.35s ease-in-out;
+    min-width: 130px;
+    
+    z-index: 99;
+    position: relative;
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(4px) saturate(120%);
+  -webkit-backdrop-filter: blur(4px) saturate(120%);
+  border: 2px solid rgba(255, 255, 255, 0.45);
+  border-radius: 12px;
+  box-shadow: 0 6px 16px rgba(31, 38, 135, 0.16),
+              inset 0 1px 6px rgba(255, 255, 255, 0.25);
+margin-top: 40%;
+font-size: 30px;
+} 
+.glass2 {
   background:radial-gradient(rgba(178, 209, 255, 0.788) 0%, rgba(36, 124, 239, 0.646) 90%);
   backdrop-filter: blur(4px) saturate(120%);
   -webkit-backdrop-filter: blur(4px) saturate(120%);
   border: 1px solid rgba(255, 255, 255, 0.45);
   box-shadow: 0 6px 16px rgba(31, 38, 135, 0.16),
               inset 0 1px 6px rgba(255, 255, 255, 0.25);
-min-height: 160px; display: flex; align-items: center; width: 100%;align-items: center; text-align: center; justify-content: center;display: flex-box;z-index: 9000;background-repeat: no-repeat;background-size: 100%;position:fixed;top: 0%;box-shadow: 0 0 9px black;
+max-height: 60%; display: flex; align-items: center; width: 100%; text-align: center; justify-content: center;z-index: 9000;position:relative;top: 0%;box-shadow: 0 0 9px black;
+font-size: 3vh; color: aliceblue;
 }
-.Tests{
-    display: flex; gap: 180px;
-}
-
-
+ }
 
 </style>
 </head>
 <!--- Main code structure-->
 <body style="margin: 0%;font-family:Latin Modern Roman;">
-<div class="glass2"><p style="font-size: xx-large; color: aliceblue; padding-left: 32%;">Solvay Group - Mocking team</p>
-<div style="padding-left: 13%;"><a href="IAT-Solvay-cbt/Interface.png" target="_blank" style="color: white; text-decoration: None; font-size: 25px;padding: 5px;" class="Menu glass" >Preview of Exam Interface</a>
-</div></div>
-<details class="SM2" style="list-style: none; background-color: transparent;"> <summary style="font-size: 30px;cursor: pointer;"><div style="padding: 5px;" class="Menu glass">☰ Menu</div></summary><br>
+<div class="glass2"><p>Solvay Group - Mocking team</p>
+</div>
+
+<details class="SM2" style="list-style: none; background-color: transparent;"> <summary><div style="padding: 5px;" class="Menu">☰ Menu</div></summary><br>
     <div class="D"><details class="Detanim"><summary style="font-size: larger;cursor: pointer;">Our Social Media Links</summary>
     <br>
     <a href="https://www.reddit.com/r/IATtards/"target="_blank" class="SM">
@@ -328,12 +371,12 @@ min-height: 160px; display: flex; align-items: center; width: 100%;align-items: 
 </details>
  <div>
 <div >
-<div style="padding: 3%; font-size: larger; margin-top: 160px;"><p style="color: white;">This Page hosts all the Mocks made by the Solvay Team, and its associated members, for future IAT Aspirants to practice for highest level of familiarity with the exam interface and level. As time passes, all tests planned will be added, and further corrections and updates will be considered to the exam pattern and so.</p><br>
+<div style="padding: 3%; font-size: larger; margin-top: 180px;"><p style="color: white;">This Page hosts all the Mocks made by the Solvay Team, and its associated members, for future IAT Aspirants to practice for highest level of familiarity with the exam interface and level. As time passes, all tests planned will be added, and further corrections and updates will be considered to the exam pattern and so.<br>It is advised to give the CBT test on a large screen (computer, tablet) and not on mobile for best experience.</p><br>
 <div class="glass" style="
    background-color: rgba(142, 151, 187, 0.5);
    border-radius: 25px;
    display: flexbox;
-   max-height: 400px;
+   min-height: 400px;
    max-width: 80%; 
    margin-left: 10%;
    "
@@ -352,7 +395,7 @@ min-height: 160px; display: flex; align-items: center; width: 100%;align-items: 
    </div>
 <p style="background: linear-gradient(-45deg, #5271ee75, #3c92e75b, #23a5d569, #23d5ab71);
     background-size: 400% 400%;
-     font-size: xx-large; padding: 1%; border-radius: 6px;" class="glass">●Check out all mocks published by Solvay so far</p>
+     font-size: xx-large; padding: 1%; border-radius: 6px;display: flex;" class="glass">●Check out all mocks published by Solvay so far</p>
  
 </div>
 
@@ -367,21 +410,23 @@ min-height: 160px; display: flex; align-items: center; width: 100%;align-items: 
     line-height: 1;
     padding: 8px 10px;
     margin-left: 8px;">Not made</span></p></div></a>
+</div></div>
         <p style="background: linear-gradient(-45deg, #5271ee75, #3c92e75b, #23a5d569, #23d5ab71);
     background-size: 400% 400%;
-     font-size: xx-large; padding: 1%; border-radius: 6px; margin-left: 40px; width: 115%;" class="glass">●Tests Made by u/ProfPrac</p>
-      <p style="margin-left: 25px; border-radius:3px; background-color: aliceblue; font-size:20px;">Biology added by ASClasher</p>      
-    <a href="IAT-Solvay-cbt/PracBank Test 1 - CBT.html" style="color: black;text-decoration: none;" target="_blank"><div class="P1"><p style="margin-left: 12px;">PracBank Test - 1</p></div></a><br>
+     font-size: xx-large; padding: 1%; border-radius: 6px;display: flex; width: 95%;margin-left: 2.5%;" class="glass">●Tests Made by u/ProfPrac</p>
+    <div style="display: flex; overflow: auto; flex-direction: column;">
+      <p style="border-radius:3px; background-color: aliceblue; font-size:20px;text-align: center; width: 30%;margin-left: 30%;">Biology added by ASClasher</p>      
+    <a href="IAT-Solvay-cbt/PracBank Test 1 - CBT.html" style="color: black;text-decoration: none;" target="_blank"><div class="P1"><p style="margin-left: 12px;">PracBank Test - 1</p></div></a> <br><br><br>
     <a href="IAT-Solvay-cbt/PracBank Test 2 - CBT.html" style="color: black;text-decoration: none;" target="_blank"><div class="P2"><p style="margin-left: 12px;">PracBank Test - 2<span style="font-size: small;background-color: aliceblue; border-radius: 9px; display: inline-flex;
     align-items: center;
     vertical-align: middle;
     line-height: 1;
     padding: 8px 10px;
-    margin-left: 8px;">Newly Added!</span></p></div></a><br><br>
-    </div>
+    margin-left: 8px;">Newly Added!</span></p></div></a>
+    
    
 </div>
-
+<br><br><br><br>
 
 
 </div>
@@ -397,4 +442,3 @@ min-height: 160px; display: flex; align-items: center; width: 100%;align-items: 
 
 </body>
 </html>
-
