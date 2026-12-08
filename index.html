@@ -220,6 +220,7 @@ box-shadow: 0 0 90px rgba(0, 0, 0, 0.7);
 
 .SM2[open] .Menu{
      color: rgb(0, 0, 0); border-radius: 6px;
+     margin-top: 0%;
      
 }
 @keyframes gradient {
@@ -308,7 +309,64 @@ max-height: 60%; display: flex; align-items: center; width: 100%; text-align: ce
 font-size: 3vh; color: aliceblue;
 }
  }
+@media (prefers-color-scheme: dark){
+     .A{
+    border: 0px solid rgb(23, 23, 23);
+    Margin-left: 6%;
+    margin-right: 10%; 
+    margin-top: 0%;
+    border-radius: 10px;
+    background: linear-gradient( 90deg, rgba(0, 0, 0, 1) 0%, rgb(190, 202, 170) 100%);
+    font-family: "Latin Modern Roman", serif; font-size: 30px; font-weight: 200;
+    animation: Anim 900ms 0s both;
+    animation-iteration-count: 1;
+    position: relative;
+    text-shadow: 30px;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+    box-shadow: inset 5px 0 #638d26;
+    min-height: 50px;color: white;
+    }   
 
+.B{
+    border: 0px solid rgb(46, 45, 45);
+    Margin-left: 6%;
+    margin-right: 10%; 
+    margin-top: 2%;
+  
+    border-radius: 10px;
+    background: linear-gradient( 90deg, rgba(0, 0, 0, 1) 0%, #9ccfcf 100%);
+    font-family: "Latin Modern Roman", serif; font-size: 30px; font-weight: 200;
+    animation: Anim 900ms 100ms both;
+    animation-iteration-count: 1;
+    position: relative;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+    box-shadow: inset 5px 0 #268d8d;
+    min-height: 50px;color: white;
+}
+.C{
+    border: 0px solid rgb(74, 162, 121);
+    Margin-left: 6%;
+    margin-right: 10%; 
+    margin-top: 2%;
+    
+    border-radius: 10px;
+    background: linear-gradient( 90deg, rgba(0, 0, 0, 1) 0%, #947ea2 100%);
+    font-family: "Latin Modern Roman", serif; font-size: 30px; font-weight: 200; 
+    animation: Anim 900ms 200ms both;
+    animation-iteration-count: 1;
+    position: relative;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+    box-shadow: inset 5px 0 #64268d;
+    min-height: 50px;
+    color: white;
+}
+body{
+    background: linear-gradient(-45deg, #1330a55d, #2151806f, #805ed65f, #0f6e5851);
+    background-size: 400% 400%;animation: gradient 120s ease infinite;overscroll-behavior: none;scroll-behavior: smooth;
+    color: white;
+    background-color: black;
+}
+}
 </style>
 </head>
 <!--- Main code structure-->
@@ -395,7 +453,7 @@ font-size: 3vh; color: aliceblue;
    </div>
 <p style="background: linear-gradient(-45deg, #5271ee75, #3c92e75b, #23a5d569, #23d5ab71);
     background-size: 400% 400%;
-     font-size: xx-large; padding: 1%; border-radius: 6px;display: flex;" class="glass">●Check out all mocks published by Solvay so far</p>
+     font-size: xx-large; padding: 1%; border-radius: 6px;display: flex;animation: gradient 45s ease infinite;" class="glass">●Check out all mocks published by Solvay so far</p>
  
 </div>
 
@@ -413,7 +471,7 @@ font-size: 3vh; color: aliceblue;
 </div></div>
         <p style="background: linear-gradient(-45deg, #5271ee75, #3c92e75b, #23a5d569, #23d5ab71);
     background-size: 400% 400%;
-     font-size: xx-large; padding: 1%; border-radius: 6px;display: flex; width: 95%;margin-left: 2.5%;" class="glass">●Tests Made by u/ProfPrac</p>
+     font-size: xx-large; padding: 1%; border-radius: 6px;display: flex; width: 95%;margin-left: 2.5%;animation: gradient 45s ease infinite;" class="glass">●Tests Made by u/ProfPrac</p>
     <div style="display: flex; overflow: auto; flex-direction: column;">
       <p style="border-radius:3px; background-color: aliceblue; font-size:20px;text-align: center; width: 30%;margin-left: 30%;">Biology added by ASClasher</p>      
     <a href="IAT-Solvay-cbt/PracBank Test 1 - CBT.html" style="color: black;text-decoration: none;" target="_blank"><div class="P1"><p style="margin-left: 12px;">PracBank Test - 1</p></div></a> <br><br><br>
@@ -435,8 +493,6 @@ font-size: 3vh; color: aliceblue;
 
 
 </script>
-
-
 
 
 
