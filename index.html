@@ -318,7 +318,9 @@ font-size: 3vh; color: aliceblue;
  }
 @media (prefers-color-scheme: dark){
     .Menu{color:white;}
-    summary{color:white;}
+    .SM2[open] .Menu{
+    border: none; color:white}
+    summary{color:white !important;}
     .SM2[open]{
 width: 350px;
 background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),url(https://i.pinimg.com/736x/57/a3/51/57a3513e2ca93a9f71ff8d78b9f02e71.jpg);
@@ -328,7 +330,7 @@ margin-top: 0%;
 color: black;
 box-shadow: 0 0 90px rgba(0, 0, 0, 0.7);
 color:white;
-
+a{color:white !important;}
 }
      .A{
     border: 0px solid rgb(23, 23, 23);
