@@ -8,7 +8,14 @@
         }
     </style>
 <style>
-
+body{
+    background: linear-gradient(-45deg, #1a48ff84, #42a1ff8e, #805ed688, #126e5971);
+    background-size: 400% 400%;animation: gradient 120s ease infinite;overscroll-behavior: none;scroll-behavior: smooth;
+}
+html{
+    
+    background-size: 400% 400%;overscroll-behavior: none;
+}
     .A{
     border: 0px solid rgb(23, 23, 23);
     Margin-left: 6%;
@@ -23,7 +30,7 @@
     text-shadow: 30px;
     transition: transform 0.25s ease, box-shadow 0.25s ease;
     box-shadow: inset 5px 0 #638d26;
-    height: 50px;
+    min-height: 50px;
     }   
 
 .B{
@@ -40,6 +47,7 @@
     position: relative;
     transition: transform 0.25s ease, box-shadow 0.25s ease;
     box-shadow: inset 5px 0 #268d8d;
+    min-height: 50px;
 }
 .C{
     border: 0px solid rgb(74, 162, 121);
@@ -55,11 +63,11 @@
     position: relative;
     transition: transform 0.25s ease, box-shadow 0.25s ease;
     box-shadow: inset 5px 0 #64268d;
-    height: 50px
+    min-height: 50px
 }
 
 .A:hover, .B:hover, .C:hover, .P1:hover, .P2:hover{
-    box-shadow: 0 3px 3px #000000c8;
+    box-shadow: 0 1px 8px #ffffff;
     transform: translateY(-10px)
 
 }
@@ -99,7 +107,7 @@
     Margin-left: 6%;
     margin-right: 10%; 
     margin-top: 2%;
-   height: 50px;
+   min-height: 50px;
     border-radius: 10px;
     background: linear-gradient(90deg,rgb(134, 188, 186) 0%, rgb(116, 209, 211) 90%);
     font-family: "Latin Modern Roman", serif; font-size: 30px; font-weight: 200; 
@@ -113,7 +121,7 @@
     Margin-left: 6%;
     margin-right: 10%; 
     margin-top: 2%;
-    height: 50px;
+    min-height: 50px;
     border-radius: 10px;
     background: linear-gradient(90deg,rgb(134, 188, 186) 0%, rgb(116, 209, 211) 90%);
     font-family: "Latin Modern Roman", serif; font-size: 30px; font-weight: 200; 
@@ -140,7 +148,7 @@ box-shadow:0 0 3px rgb(134, 178, 255) ;
     margin-left: 20px; 
     width: 150px;
     height: 100vh;
-    overflow: hidden;
+    overflow: auto;
 
     border-radius: 0 10px 10px 0;
     transition: width 0.35s ease-in-out;
@@ -208,6 +216,7 @@ box-shadow: 0 0 90px rgba(0, 0, 0, 0.7);
     100% {
         background-position: 0% 50%;
     }}
+
 @keyframes details{
     0%{
         size: 0%;opacity: 0;
@@ -216,28 +225,56 @@ box-shadow: 0 0 90px rgba(0, 0, 0, 0.7);
         size: 100%;opacity: 1;
     }
 }
-
-
-@media (min-width: 320px) and (max-width: 999px) {
-
-
-
+.opacity{
+    opacity: 0.5;
 }
 
-@media (min-width: 1000px) {
-
-
-
+@keyframes gradient {
+    0% {
+        background-position: 0% 0%;
+    }
+    50% {
+        background-position: 100% 100%;
+    }
+    100% {
+        background-position: 0% 0%;
+    }
 }
+.glass {
+  position: relative;
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(4px) saturate(120%);
+  -webkit-backdrop-filter: blur(4px) saturate(120%);
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  border-radius: 2rem;
+  box-shadow: 0 6px 16px rgba(31, 38, 135, 0.16),
+              inset 0 1px 6px rgba(255, 255, 255, 0.25);
+}
+.glass2 {
+  position: relative;
+  background:radial-gradient(rgba(178, 209, 255, 0.788) 0%, rgba(36, 124, 239, 0.646) 90%);
+  backdrop-filter: blur(4px) saturate(120%);
+  -webkit-backdrop-filter: blur(4px) saturate(120%);
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  box-shadow: 0 6px 16px rgba(31, 38, 135, 0.16),
+              inset 0 1px 6px rgba(255, 255, 255, 0.25);
+min-height: 160px; display: flex; align-items: center; width: 100%;align-items: center; text-align: center; justify-content: center;display: flex-box;z-index: 9000;background-repeat: no-repeat;background-size: 100%;position:fixed;top: 0%;box-shadow: 0 0 9px black;
+}
+.Tests{
+    display: flex; gap: 180px;
+}
+
+
 
 </style>
 </head>
 <!--- Main code structure-->
-<body style="margin: 0%; background-image:radial-gradient(rgba(255, 255, 255, 0)0%, rgb(255, 255, 255)100%), url(https://media.springernature.com/lw685/springer-static/image/art%3A10.1007%2Fs11044-023-09905-9/MediaObjects/11044_2023_9905_Fig2_HTML.png); background-position: 0px;background-position-y:300px ; background-repeat: no-repeat;font-family:Latin Modern Roman;">
-<div style="height: 160px; display: flex; align-items: center; width: 100%;align-items: center; text-align: center; justify-content: center;display: flex-box;z-index: 9000; background-image: url(https://www.haraldhau.com/wp-content/uploads/header-blue.jpg);background-repeat: no-repeat;background-size: 100%;position:fixed;top: 0%;"><p style="font-size: xx-large; color: aliceblue; padding-left: 30%;">Solvay Group - Mocking team</p>
-<div style="padding-left: 15%;"><a href="IAT-Solvay-cbt/Interface.png" target="_blank" style="color: white; text-decoration: None; font-size: 25px;" class="Menu" >Preview of Exam Interface</a>
+<body style="margin: 0%;font-family:Latin Modern Roman;">
+<div class="glass2"><p style="font-size: xx-large; color: aliceblue; padding-left: 32%;">Solvay Group - Mocking team</p>
+<div style="padding-left: 13%;"><a href="IAT-Solvay-cbt/Interface.png" target="_blank" style="color: white; text-decoration: None; font-size: 25px;padding: 5px;" class="Menu glass" >Preview of Exam Interface</a>
 </div></div>
-<details class="SM2" style="list-style: none; background-color: transparent;"> <summary style="font-size: 30px;cursor: pointer;"><div class="Menu">☰ Menu</div></summary><br><div class="D"><details class="Detanim"><summary style="font-size: larger;cursor: pointer;">Our Social Media Links</summary>
+<details class="SM2" style="list-style: none; background-color: transparent;"> <summary style="font-size: 30px;cursor: pointer;"><div style="padding: 5px;" class="Menu glass">☰ Menu</div></summary><br>
+    <div class="D"><details class="Detanim"><summary style="font-size: larger;cursor: pointer;">Our Social Media Links</summary>
     <br>
     <a href="https://www.reddit.com/r/IATtards/"target="_blank" class="SM">
    
@@ -263,8 +300,6 @@ box-shadow: 0 0 90px rgba(0, 0, 0, 0.7);
         <li>u/ASClasher for designing the websites and CBT's (Hey thats me!)</li>
         <li>u/Image_Similar for allowing association of the project as the official portal for Solvay</li>
      </ul>
-    
-     
     </details></div>
     <br>
 <div class="D">
@@ -291,45 +326,20 @@ box-shadow: 0 0 90px rgba(0, 0, 0, 0.7);
 </div>
 <br>
 </details>
-    
-
-<div style="padding: 3%; font-size: larger; margin-top: 160px;">This Page hosts all the Mocks made by the Solvay Team, and its associated members, for future IAT Aspirants to practice for highest level of familiarity with the exam interface and level. As time passes, all tests planned will be added, and further corrections and updates will be considered to the exam pattern and so.<br>
-<p style="background: linear-gradient(-45deg, #5271ee, #3c92e7, #23a6d5, #23d5ab);
-    background-size: 400% 400%;
-    animation: gradient 15s ease infinite; font-size: xx-large; padding: 1%; border-radius: 6px;">●Check out all mocks published by Solvay so far</p>
- 
-</div>
-<div style="display: flex; gap: 180px;">  
-
-    <div style="width: 80%;margin-top: -5%;">
-        <a href="IAT-Solvay-cbt/Solvay IAT Mock Test 1 - CBT.html" style="color: black;text-decoration: none;" target="_blank"><div class="A"><p style="margin-left: 12px;">Solvay Mock Test - 1</p></div></a><br>
-        <a href="IAT-Solvay-cbt/Solvay IAT Mock Test 2 - CBT (1).html" style="color: black;text-decoration: none;" target="_blank"><div class="B"><p style="margin-left: 12px;">Solvay Mock Test - 2</p></div></a><br>
-        <a href="" style="color: black;text-decoration: none;" target="_blank"><div class="C"><p style="color: rgb(103, 103, 103);margin-left: 12px;">Solvay Mock Test - 3 <span style="font-size: small;background-color: beige; border-radius: 9px; display: inline-flex;
-    align-items: center;
-    vertical-align: middle;
-    line-height: 1;
-    padding: 8px 10px;
-    margin-left: 8px;">Not made</span></p></div></a>
-        <p style="background: linear-gradient(-45deg, #5271ee, #3c92e7, #23a6d5, #23d5ab);
-    background-size: 400% 400%;
-    animation: gradient 15s ease infinite; font-size: xx-large; padding: 1%; border-radius: 6px; margin-left: 40px;">●Tests Made by u/ProfPrac</p>
-      <p style="margin-left: 25px; border-radius:3px, background-color: aliceblue; font-size:20px;">Biology added by ASClasher</p>      
-    <a href="IAT-Solvay-cbt/PracBank Test 1 - CBT.html" style="color: black;text-decoration: none;" target="_blank"><div class="P1"><p style="margin-left: 12px;">PracBank Test - 1</p></div></a><br>
-    <a href="IAT-Solvay-cbt/PracBank Test 2 - CBT.html" style="color: black;text-decoration: none;" target="_blank"><div class="P2"><p style="margin-left: 12px;">PracBank Test - 2<span style="font-size: small;background-color: aliceblue; border-radius: 9px; display: inline-flex;
-    align-items: center;
-    vertical-align: middle;
-    line-height: 1;
-    padding: 8px 10px;
-    margin-left: 8px;">Newly Added!</span></p></div></a><br><br>
-    </div>
-   <div style="
-   background-color: bisque;
-   border-radius: 5px;
+ <div>
+<div >
+<div style="padding: 3%; font-size: larger; margin-top: 160px;"><p style="color: white;">This Page hosts all the Mocks made by the Solvay Team, and its associated members, for future IAT Aspirants to practice for highest level of familiarity with the exam interface and level. As time passes, all tests planned will be added, and further corrections and updates will be considered to the exam pattern and so.</p><br>
+<div class="glass" style="
+   background-color: rgba(142, 151, 187, 0.5);
+   border-radius: 25px;
    display: flexbox;
    max-height: 400px;
-   ">
-    <p style="
-    background-color: rgb(212, 167, 110);
+   max-width: 80%; 
+   margin-left: 10%;
+   "
+   >
+    <p style="border-top-left-radius: 25px;border-top-right-radius: 25px;
+    background-color: rgba(110, 212, 203, 0.4);
     margin-top: 0%;
     margin-bottom: 0%; align-content: space-evenly; font-size: x-large;
     " align="center">Our exam system provides</p>
@@ -340,6 +350,51 @@ box-shadow: 0 0 90px rgba(0, 0, 0, 0.7);
         <li>A special TCS iON Simulation system, simulating the real time delays of the ancieng infrastructure (sadly) used by our premiere examination-conductor.</li><br>
     </ul>
    </div>
+<p style="background: linear-gradient(-45deg, #5271ee75, #3c92e75b, #23a5d569, #23d5ab71);
+    background-size: 400% 400%;
+     font-size: xx-large; padding: 1%; border-radius: 6px;" class="glass">●Check out all mocks published by Solvay so far</p>
+ 
 </div>
+
+<div style="display: flex; gap: 180px;" class="Tests">  
+
+    <div style="width: 80%;margin-top: -5%;">
+        <a href="IAT-Solvay-cbt/Solvay IAT Mock Test 1 - CBT.html" style="color: black;text-decoration: none;" target="_blank"><div class="A"><p style="margin-left: 12px;">Solvay Mock Test - 1</p></div></a><br>
+        <a href="IAT-Solvay-cbt/Solvay IAT Mock Test 2 - CBT (1).html" style="color: black;text-decoration: none;" target="_blank"><div class="B"><p style="margin-left: 12px;">Solvay Mock Test - 2</p></div></a><br>
+        <a href="" style="color: black;text-decoration: none;" target="_blank"><div class="C"><p style="color: rgb(103, 103, 103);margin-left: 12px;">Solvay Mock Test - 3 <span style="font-size: small;background-color: beige; border-radius: 9px; display: inline-flex;
+    align-items: center;
+    vertical-align: middle;
+    line-height: 1;
+    padding: 8px 10px;
+    margin-left: 8px;">Not made</span></p></div></a>
+        <p style="background: linear-gradient(-45deg, #5271ee75, #3c92e75b, #23a5d569, #23d5ab71);
+    background-size: 400% 400%;
+     font-size: xx-large; padding: 1%; border-radius: 6px; margin-left: 40px; width: 115%;" class="glass">●Tests Made by u/ProfPrac</p>
+      <p style="margin-left: 25px; border-radius:3px; background-color: aliceblue; font-size:20px;">Biology added by ASClasher</p>      
+    <a href="IAT-Solvay-cbt/PracBank Test 1 - CBT.html" style="color: black;text-decoration: none;" target="_blank"><div class="P1"><p style="margin-left: 12px;">PracBank Test - 1</p></div></a><br>
+    <a href="IAT-Solvay-cbt/PracBank Test 2 - CBT.html" style="color: black;text-decoration: none;" target="_blank"><div class="P2"><p style="margin-left: 12px;">PracBank Test - 2<span style="font-size: small;background-color: aliceblue; border-radius: 9px; display: inline-flex;
+    align-items: center;
+    vertical-align: middle;
+    line-height: 1;
+    padding: 8px 10px;
+    margin-left: 8px;">Newly Added!</span></p></div></a><br><br>
+    </div>
+   
+</div>
+
+
+
+</div>
+</div> 
+<script>
+
+
+</script>
+
+
+
+
+
 </body>
 </html>
+
