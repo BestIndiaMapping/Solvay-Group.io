@@ -1,30 +1,27 @@
 <!doctype html>
 <html>
-<meta name="description"
-content="Practice for the IISER Aptitude Test (IAT)
-with free online mock tests by Solvay Group.
-Attempt realistic CBT-style tests with instant
-evaluation, detailed solutions and performance review.">
-
-<meta name="keywords"
-content="IAT mock test, IISER mock test, IAT
-practice test, IISER aptitude test, IAT online test">
-
-<meta name="robots" content="index, follow">
-
-<link rel="canonical"
-href="https://bestindiamapping.github.io/Solvay-Group.io/">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">    
 <link rel="stylesheet" href="https://lalten.github.io/lmweb/style/latinmodern-roman.css">
 <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css"><head>
-    <meta name="google-site-verification" content="k1UWf-ZTuV1o2QlbWQjMyalNP0-WD136zEnVvJEy2qA" />
     <style>
-        @keyframes Anim{
-           0%   {background: transparent; opacity: 0; left:-10000px; top:0px;}
-           100%  {background-color:rgba(23, 23, 23, 0); left:0px; top:0px;opacity: 1;}
-
-        }
-    </style>
+@keyframes Anim
+{
+    0%
+    {
+        background: transparent;
+        opacity: 0;
+        left:-10000px;
+        top:0px;
+    }
+    100%
+    {
+        background-color:rgba(23, 23, 23, 0);
+        left:0px;
+        top:0px;
+        opacity: 1;
+    }
+}
+</style>
 <style>
 body{
     background: linear-gradient(-45deg, #1a48ff84, #42a1ff8e, #805ed688, #126e5971);
@@ -409,13 +406,47 @@ body{
     background-color: black;
 }
 }
+.Menu2{
+    color: white; 
+    transition: width 0.35s ease-in-out, height 0.35s ease-in-out, font-size 0.35s ease-in-out, margin-left 0.35s ease-in-out ;
+    cursor: pointer;
+    z-index: 99;
+  background: rgba(164, 164, 164, 0.4);
+  backdrop-filter: blur(4px) saturate(120%);
+  -webkit-backdrop-filter: blur(4px) saturate(120%);
+  border: 2px solid rgba(255, 255, 255, 0.45);
+  border-radius: 12px;
+  box-shadow: 0 6px 16px rgba(31, 38, 135, 0.16),
+              inset 0 1px 6px rgba(255, 255, 255, 0.25);
+  font-size: 3vh;
+  width: 60px; height: 7%; position: fixed; font-size: 30px; margin-left: 93%;margin-top: 4%;
+  padding-bottom: -5px;
+ 
+}
+.Menu2:hover{
+    text-shadow: 0 0 4px rgb(255, 255, 255);
+	font-size: 25px;
+    margin-left: 85%; margin-top: 4%;
+	height: 12%;
+	width: 180px;
+	
+}
+.Menu2::after{
+content: "Return to Homepage";color: white;opacity: 0;transition: opacity 0.35s ease-in-out;white-space-collapse: collapse;font-size: 25px;transition-delay: -0.35s;
+}
+
+
+.Menu2:hover::after{
+	opacity: 1;transition-delay: 0.35s;
+}
+
 </style>
 </head>
 <!--- Main code structure-->
 <body style="margin: 0%;font-family:Latin Modern Roman;">
 <div class="glass2"><p>Solvay Group - Mocking team</p>
 </div>
-
+<div style="display: flex; flex-direction: row;">
 <details class="SM2" style="list-style: none; background-color: transparent;"> <summary><div style="padding: 5px;" class="Menu">☰ Menu</div></summary><br>
     <div class="D"><details class="Detanim"><summary style="font-size: larger;cursor: pointer;">Our Social Media Links</summary>
     <br>
@@ -425,7 +456,7 @@ body{
    <img src="https://static.vecteezy.com/system/resources/previews/018/930/474/non_2x/reddit-logo-reddit-icon-transparent-free-png.png" style="width: 55px; height: 55px;align-self: center; color:black !important;"><p> View our reddit: r/IATards</p></a><br>
    <a href="https://discord.gg/mQGPjVYQgf"
    target="_blank"
-   class="SM">
+   class="SM" style="color:black !important;">
    <img src="https://static.vecteezy.com/system/resources/thumbnails/018/930/604/small/discord-logo-discord-icon-transparent-free-png.png"
         style="width: 55px;
                height: 55px;">
@@ -469,6 +500,10 @@ body{
 </div>
 <br>
 </details>
+<div class="Menu2" style="text-align: center; z-index: 9999999;">
+	🏠︎
+</div>
+</div>
  <div>
 <div >
 <div style="padding: 3%; font-size: larger; margin-top: 180px;"><p style="color: white;">This Page hosts all the Mocks made by the Solvay Team, and its associated members, for future IAT Aspirants to practice for highest level of familiarity with the exam interface and level. As time passes, all tests planned will be added, and further corrections and updates will be considered to the exam pattern and so.<br>It is advised to give the CBT test on a large screen (computer, tablet) and not on mobile for best experience.</p><br>
@@ -476,8 +511,8 @@ body{
    background-color: rgba(142, 151, 187, 0.5);
    border-radius: 25px;
    display: flexbox;
-   min-height: 500px;
-   max-width: 85%; 
+   min-height: 400px;
+   max-width: 80%; 
    margin-left: 10%;
    "
    >
@@ -487,12 +522,10 @@ body{
     margin-bottom: 0%; align-content: space-evenly; font-size: x-large;
     " align="center">Our exam system provides</p>
     <ul style="align-content:space-evenly ; font-size: large">
-        <li>Free, CBT Based mock tests for IAT and (Soon) NEST</li>
         <li>Smooth, clear, and highly replicated exam interface almost true to the real deal.</li><br>
         <li>Basic accessability features like dark mode, scientific constants, calculator.</li><br>
         <li>Exams complete with accurate grading, and end of exam solutions to turn the exam into a learning experience.</li><br>
         <li>A special TCS iON Simulation system, simulating the real time delays of the ancieng infrastructure (sadly) used by our premiere examination-conductor.</li><br>
-        <li>Highly simulated and relevant quesitons based on past year PYQ's for bestPhysics, Chemistry, Mathematics and Biology practice.</li><br>
     </ul>
    </div>
 <p style="background: linear-gradient(-45deg, #5271ee75, #3c92e75b, #23a5d569, #23d5ab71);
